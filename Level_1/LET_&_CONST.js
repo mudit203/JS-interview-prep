@@ -52,9 +52,9 @@
 //---------------------------------------------------------------------------------------------------------------
 
 
+//POINT TO REMEMBER:- VAR IS NOT BLOCK SCOPED BUT FUNCTION SCOPED MEANS THAT if a var is declared inside a block then it can be 
+// accessed outside the block but if var is declared inside a function then it cant be accessed outside it!!
 
- 
+//WHEREAS LET AND CONST ARE BLOCK SCOPED THEY CANT BE ACCESSED OUTSIDE A BLOCK
 
-
-  
   
